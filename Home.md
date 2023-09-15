@@ -9,7 +9,20 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
   - O combo poderá ser escolhido na seguinte sequência: Lanche, acompanhamento e bebida (todos opcionais)
   - Na etapa de seleção deverá ser exibido nome, descrição e preço de cada produto
 - Pagamento
-  - 
+  - Opção de pagamento integrada para MVP, QRCode do Mercado Pago.
+- Acompanhamento
+  - Após pedido finalizado e pagamento confirmado, ele será enviado para preparo na cozinha
+  - Monitor para o cliente acompanhar o progresso do pedido com as seguintes etapas: Recebido / Em preparação / Pronto / Finalizado
+- Entrega
+  - Quando o pedido estiver pronto, o sistema deverá notificar o cliente que ele está pronto para retirada
+  - Quando o pedido for retirado, o status deverá ser atualizado para finalizado
+- Gerenciar clientes
+  - CRUD clientes para campanhas promocionais
+- Gerenciar produtos e categorias
+  - Categorias necessárias: Lanche, Acompanhamento, Bebida e Sobremesa
+- Acompanhamento de pedidos
+  - Acompanhar os pedidos em andamento (Estabelecimento) e o tempo de espera
+
 ***
 
 ## Requisitos técnicos do tech challenge
@@ -29,11 +42,13 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 - [ ] Aplicação deverá ser escalável para atender grandes volumes nos horários de pico
 - [ ] Banco de dados
     - [ ] Trabalhar e organizar a fila dos pedidos apenas em banco de dados
+
 **Entregável 3**
 - [ ] Dockerfile
 - [ ] docker-compose
 
 ## Integrantes
 
+### Grupo 70
 ***
 
