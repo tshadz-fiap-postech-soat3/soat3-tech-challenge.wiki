@@ -27,8 +27,8 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 
 ## Requisitos técnicos do tech challenge
 **Entregável 1**
-- [ ] Realização do pedido e pagamento
-- [ ] Preparação e entrega do pedido
+- [ ] Documento do sistema (DDD) Realização do pedido e pagamento
+- [ ] Documento do sistema (DDD) Preparação e entrega do pedido
 
 **Entregável 2**
 - [ ] Uma aplicação para todo o backend (monolito) utilizando arquitetura hexagonal
