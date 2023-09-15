@@ -10,13 +10,14 @@
 > CRUD de itens e clientes
 
 ## Linguagem Ubíqua
-**Client / Customer**
-Categoria / Category
-Produto / Product
-Pedido / Order
-Pagamento / Payment
-Número de Identificação / ID
-Documento de Identificação / CPF
+#### Client / Customer
+#### Categoria / Category
+#### Produto / Product
+#### Pedido / Order
+#### Pagamento / Payment
+#### Número de Identificação / ID
+#### Documento de Identificação / CPF
+#### Colaborador / Employee
 
 ## Storytelling
 ## Event Storming
