@@ -42,3 +42,7 @@ Tela para exibição do status dos pedidos que estão em preparo e prontos para 
 #### Retirada
 ![image](https://github.com/tshadz/soat3-tech-chalenge/assets/80704054/1a406160-8e24-468e-af14-81619330f4de)
 ## Event Storming
+### Brainstorming
+![image](https://github.com/tshadz/soat3-tech-chalenge/assets/80704054/40c18c7c-2edb-469c-b50a-3e6730ffd2bd)
+### Eventos pivotais
+![image](https://github.com/tshadz/soat3-tech-chalenge/assets/80704054/cdb1f56e-6ce1-4901-9a61-e0f747ae79a0)
