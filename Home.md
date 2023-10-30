@@ -27,25 +27,25 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 
 ## Requisitos técnicos do tech challenge
 **Entregável 1**
-- [ ] Documento do sistema (DDD) Realização do pedido e pagamento
-- [ ] Documento do sistema (DDD) Preparação e entrega do pedido
+- [x] Documento do sistema (DDD) Realização do pedido e pagamento
+- [x] Documento do sistema (DDD) Preparação e entrega do pedido
 
 **Entregável 2**
-- [ ] Uma aplicação para todo o backend (monolito) utilizando arquitetura hexagonal
-- [ ] APIs
-    - [ ] Cadastro do Cliente
-    - [ ] Identificação do Cliente via CPF
-    - [ ] Criar, editar e remover produto
-    - [ ] Buscar produtos por categoria
-    - [ ] Fake checkout, apenas enviar os produtos escolhidos para a fila
-    - [ ] Listar os pedidos
-- [ ] Aplicação deverá ser escalável para atender grandes volumes nos horários de pico
-- [ ] Banco de dados
-    - [ ] Trabalhar e organizar a fila dos pedidos apenas em banco de dados
+- [x] Uma aplicação para todo o backend (monolito) utilizando arquitetura hexagonal
+- [x] APIs
+    - [x] Cadastro do Cliente
+    - [x] Identificação do Cliente via CPF
+    - [x] Criar, editar e remover produto
+    - [x] Buscar produtos por categoria
+    - [x] Fake checkout, apenas enviar os produtos escolhidos para a fila
+    - [x] Listar os pedidos
+- [x] Aplicação deverá ser escalável para atender grandes volumes nos horários de pico
+- [x] Banco de dados
+    - [x] Trabalhar e organizar a fila dos pedidos apenas em banco de dados
 
 **Entregável 3**
-- [ ] Dockerfile
-- [ ] docker-compose
+- [x] Dockerfile
+- [x] docker-compose
 
 ## Integrantes
 
