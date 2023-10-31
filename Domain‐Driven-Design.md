@@ -46,3 +46,7 @@ Tela para exibição do status dos pedidos que estão em preparo e prontos para 
 ![image](https://github.com/tshadz/soat3-tech-chalenge/assets/80704054/40c18c7c-2edb-469c-b50a-3e6730ffd2bd)
 ### Eventos pivotais
 ![image](https://github.com/tshadz/soat3-tech-chalenge/assets/80704054/cdb1f56e-6ce1-4901-9a61-e0f747ae79a0)
+### Contexto
+![image](https://github.com/tshadz/soat3-tech-chalenge/assets/80704054/c6bd3bad-e1f1-4d28-9d15-9b4d22673c24)
+### Link para o Miro
+https://miro.com/app/board/uXjVMlviq5A=/
