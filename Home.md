@@ -25,7 +25,7 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 
 ***
 
-## Requisitos técnicos do tech challenge
+## Requisitos técnicos do tech challenge fase 1
 **Entregável 1**
 - [x] Documento do sistema (DDD) Realização do pedido e pagamento
 - [x] Documento do sistema (DDD) Preparação e entrega do pedido
@@ -46,6 +46,31 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 **Entregável 3**
 - [x] Dockerfile
 - [x] docker-compose
+
+## Requisitos técnicos do tech challenge fase 2
+**Entregável 1**
+- [ ] Checkout Pedido deverá receber os produtos solicitados e retornar a identificação do pedido
+- [ ] Consultar statua pagamento do pedido, que informa se o pagamento foi aprovado ou não
+- [ ] Webhook para receber a confirmação de pagamento aprovado ou recusado
+- [ ] A lista de pedidos deverá retorná-los com duas descrições, ordenados com a seguinte regra:
+     - [ ] Pronto > Em preparação > Recebido
+     - [ ] Pedidos mais antigos primeiros e mais novos depois
+     - [ ] Pedidos com status Finalizado não devem aparecer na lista
+- [ ] Visualizar o status do pedido
+
+**Entregável 2**
+- [ ] Criar uma arquitetura no Kubernetes - diagrama
+- [ ] Com os requisitos funcionais do entregáveis
+- [ ] Escalabilidade com aumento e diminuição de Pods conforme demanda
+- [ ] Os arquivos manifestos (yaml) precisam estar no Github junto com a nova versão do código
+
+**Entregável 3**
+- [ ] Entrega da documentação no ReadMe
+- [ ] Desenho da arquitetura com os requisitos do negócios e os requisitos e infraestrutura
+- [ ] Collection com todas as APIs desenvolvidas com exemplo de requisição
+- [ ] Guia completo com todas as instruções para execução do projeto e a ordem da execução das APIs
+- [ ] Link para vídeo demonstrando a arquitetura desenvolvida, postado no Youtube ou Vimeo
+
 
 ## Integrantes
 
