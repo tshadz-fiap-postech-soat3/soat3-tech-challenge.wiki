@@ -51,8 +51,8 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 **Entregável 1**
 - [x] Checkout Pedido deverá receber os produtos solicitados e retornar a identificação do pedido
 - [x] Consultar status pagamento do pedido, que informa se o pagamento foi aprovado ou não
-- [ ] A lista de pedidos deverá retorná-los com suas descrições, ordenados com a seguinte regra:
-     - [ ] Pronto > Em preparação > Recebido
+- [x] A lista de pedidos deverá retorná-los com suas descrições, ordenados com a seguinte regra:
+     - [x] Pronto > Em preparação > Recebido
      - [x] Pedidos mais antigos primeiros e mais novos depois
      - [x] Pedidos com status Finalizado não devem aparecer na lista
 - [x] Visualizar o status do pedido
