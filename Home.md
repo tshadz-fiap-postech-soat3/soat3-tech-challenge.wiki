@@ -53,18 +53,18 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 - [x] Consultar status pagamento do pedido, que informa se o pagamento foi aprovado ou não
 - [ ] A lista de pedidos deverá retorná-los com suas descrições, ordenados com a seguinte regra:
      - [ ] Pronto > Em preparação > Recebido
-     - [ ] Pedidos mais antigos primeiros e mais novos depois
-     - [ ] Pedidos com status Finalizado não devem aparecer na lista
+     - [x] Pedidos mais antigos primeiros e mais novos depois
+     - [x] Pedidos com status Finalizado não devem aparecer na lista
 - [x] Visualizar o status do pedido
 
 **Entregável 2**
 - [x] Criar uma arquitetura no Kubernetes - diagrama
-- [x] Com os requisitos funcionais do entregáveis
+- [x] Com os requisitos funcionais dos entregáveis
 - [x] Escalabilidade com aumento e diminuição de Pods conforme demanda
 - [x] Os arquivos manifestos (yaml) precisam estar no Github junto com a nova versão do código
 
 **Entregável 3**
-- [ ] Entrega da documentação no ReadMe
+- [x] Entrega da documentação no ReadMe
 - [x] Desenho da arquitetura com os requisitos do negócios e os requisitos e infraestrutura
 - [x] Collection com todas as APIs desenvolvidas com exemplo de requisição
 - [x] Guia completo com todas as instruções para execução do projeto e a ordem da execução das APIs
