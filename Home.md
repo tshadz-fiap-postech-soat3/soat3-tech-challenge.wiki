@@ -49,8 +49,8 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 
 ## Requisitos técnicos do tech challenge fase 2
 **Entregável 1**
-- [ ] Checkout Pedido deverá receber os produtos solicitados e retornar a identificação do pedido
-- [ ] Consultar status pagamento do pedido, que informa se o pagamento foi aprovado ou não
+- [x] Checkout Pedido deverá receber os produtos solicitados e retornar a identificação do pedido
+- [x] Consultar status pagamento do pedido, que informa se o pagamento foi aprovado ou não
 - [ ] A lista de pedidos deverá retorná-los com suas descrições, ordenados com a seguinte regra:
      - [ ] Pronto > Em preparação > Recebido
      - [ ] Pedidos mais antigos primeiros e mais novos depois
@@ -58,16 +58,16 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 - [x] Visualizar o status do pedido
 
 **Entregável 2**
-- [ ] Criar uma arquitetura no Kubernetes - diagrama
+- [x] Criar uma arquitetura no Kubernetes - diagrama
 - [x] Com os requisitos funcionais do entregáveis
 - [x] Escalabilidade com aumento e diminuição de Pods conforme demanda
 - [x] Os arquivos manifestos (yaml) precisam estar no Github junto com a nova versão do código
 
 **Entregável 3**
 - [ ] Entrega da documentação no ReadMe
-- [ ] Desenho da arquitetura com os requisitos do negócios e os requisitos e infraestrutura
+- [x] Desenho da arquitetura com os requisitos do negócios e os requisitos e infraestrutura
 - [x] Collection com todas as APIs desenvolvidas com exemplo de requisição
-- [ ] Guia completo com todas as instruções para execução do projeto e a ordem da execução das APIs
+- [x] Guia completo com todas as instruções para execução do projeto e a ordem da execução das APIs
 - [ ] Link para vídeo demonstrando a arquitetura desenvolvida, postado no Youtube ou Vimeo
 
 
