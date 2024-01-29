@@ -68,7 +68,7 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 - [x] Desenho da arquitetura com os requisitos do negócios e os requisitos e infraestrutura
 - [x] Collection com todas as APIs desenvolvidas com exemplo de requisição
 - [x] Guia completo com todas as instruções para execução do projeto e a ordem da execução das APIs
-- [ ] Link para vídeo demonstrando a arquitetura desenvolvida, postado no Youtube ou Vimeo
+- [x] Link para vídeo demonstrando a arquitetura desenvolvida, postado no Youtube ou Vimeo
 
 
 ## Integrantes
