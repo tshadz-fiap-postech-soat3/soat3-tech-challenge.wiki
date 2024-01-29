@@ -7,3 +7,6 @@ A segunda fase do projeto foi planejada para realizar a implementação dos conc
 
 ![image](https://github.com/tshadz/soat3-tech-chalenge/assets/80704054/43e46e51-a0a1-43e0-af14-51ebc4f3fa96)
 
+## Link para vídeo demonstrando a arquitetura desenvolvida, postado no Vimeo
+
+[FIAP - Tech Challenge - FASE 2](https://vimeo.com/907332396/784a9c8397?share=copy)
