@@ -71,18 +71,5 @@ Sistema de controle de pedidos em uma lanchonete de bairro, garantindo que o ate
 - [x] Link para vídeo demonstrando a arquitetura desenvolvida, postado no Youtube ou Vimeo
 
 
-## Integrantes
-
-<table> 
-<tr>
- 
- <td align="center"><a href="https://github.com/tshadz"><img style="border-radius: 50%" src="https://avatars.githubusercontent.com/u/80704054?v=4" width="100px" alt=""/>
- <br />
- <sub><b>Thaís Sombra</b></sub></a> <a href="https://github.com/tshadz">🚀</a></td>
-
-</tr>
-  
-</table>
-
 ***
 
